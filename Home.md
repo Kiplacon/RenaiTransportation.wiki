@@ -6,7 +6,11 @@ Mou sonnan ja hora
 
 Kokoro wa shinka suru yo
 
-Motto motto
+Motto motto 🍘
+
+🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺👏👏
+
+🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺🎺
 
 [Verse 1]
 
